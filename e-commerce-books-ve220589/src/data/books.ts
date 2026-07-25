@@ -1,145 +1,144 @@
-// src/data/books.ts
 import { Product } from "../types/Product";
 
 export const books: Product[] = [
   {
     id: 1,
-    title: 'Mastering C# y .NET Core',
-    price: 45.99,
-    image: 'https://placehold.co/300x450/0f172a/ffffff.png?text=Mastering+C%23',
+    title: 'Songs of the Dead',
+    price: 21.00,
+    image: 'https://i.postimg.cc/Pf0gvzXV/1.jpg',
     quantity: 1
   },
   {
     id: 2,
-    title: 'Arquitectura Backend con PHP',
+    title: 'The Dragons Favorite Strays',
     price: 38.50,
-    image: 'https://placehold.co/300x450/1e3a8a/ffffff.png?text=Backend+PHP',
+    image: 'https://i.postimg.cc/4xYH2GkV/2.jpg',
     quantity: 1
   },
   {
     id: 3,
-    title: 'Optimización en SQL Server',
-    price: 52.00,
-    image: 'https://placehold.co/300x450/0f172a/ffffff.png?text=SQL+Server',
+    title: 'The Da Vinci Code',
+    price: 51.00,
+    image: 'https://i.postimg.cc/YqshWPGj/3.jpg',
     quantity: 1
   },
   {
     id: 4,
-    title: 'Física para la Ingeniería',
-    price: 65.00,
-    image: 'https://placehold.co/300x450/1e3a8a/ffffff.png?text=Fisica+Ingenieria',
+    title: 'Harry Potter and the Philosophers Stone',
+    price: 25.00,
+    image: 'https://i.postimg.cc/0jNy6G9G/4.jpg',
     quantity: 1
   },
   {
     id: 5,
-    title: 'Termodinámica Aplicada',
+    title: 'Harry Potter and the Chamber of Secrets',
     price: 58.75,
-    image: 'https://placehold.co/300x450/0f172a/ffffff.png?text=Termodinamica',
+    image: 'https://i.postimg.cc/s26VkQpn/5.jpg',
     quantity: 1
   },
   {
     id: 6,
-    title: 'Métodos Numéricos con MATLAB',
+    title: 'Harry Potter and the Prisoner of Azkaban',
     price: 62.30,
-    image: 'https://placehold.co/300x450/1e3a8a/ffffff.png?text=MATLAB+Pro',
+    image: 'https://i.postimg.cc/zGq83S7s/6.jpg',
     quantity: 1
   },
   {
     id: 7,
-    title: 'Administración de Redes',
+    title: 'Harry Potter and the Goblet of Fire',
     price: 49.99,
-    image: 'https://placehold.co/300x450/0f172a/ffffff.png?text=Admin+Redes',
+    image: 'https://i.postimg.cc/cLDyCqrD/7.jpg',
     quantity: 1
   },
   {
     id: 8,
-    title: 'Anatomía del Entrenamiento de Fuerza',
+    title: 'Harry Potter and the Order of the Phoenix',
     price: 34.50,
-    image: 'https://placehold.co/300x450/1e3a8a/ffffff.png?text=Entrenamiento+Fuerza',
+    image: 'https://i.postimg.cc/dVWP3ML5/8.jpg',
     quantity: 1
   },
   {
     id: 9,
-    title: 'Mecánica y Mantenimiento Automotriz',
+    title: 'What Happened to Those Girls',
     price: 42.00,
-    image: 'https://placehold.co/300x450/0f172a/ffffff.png?text=Mecanica+Auto',
+    image: 'https://i.postimg.cc/15kMKJb1/9.jpg',
     quantity: 1
   },
   {
     id: 10,
-    title: 'Diseño de Sistemas Distribuidos',
+    title: 'It Came from Neverland',
     price: 55.00,
-    image: 'https://placehold.co/300x450/1e3a8a/ffffff.png?text=Sistemas+Distribuidos',
+    image: 'https://i.postimg.cc/GtZPqm7B/10.jpg',
     quantity: 1
   },
   {
     id: 11,
-    title: 'Clean Code: Habilidades Ágiles',
-    price: 40.00,
-    image: 'https://placehold.co/300x450/0f172a/ffffff.png?text=Clean+Code',
+    title: 'The Children',
+    price: 14.99,
+    image: 'https://i.postimg.cc/RCngJkb6/11.jpg',
     quantity: 1
   },
   {
     id: 12,
-    title: 'Fundamentos de Ingeniería de Software',
+    title: 'Muñeca',
     price: 50.00,
-    image: 'https://placehold.co/300x450/1e3a8a/ffffff.png?text=Ingenieria+Software',
+    image: 'https://i.postimg.cc/bJS9bng4/12.jpg',
     quantity: 1
   },
   {
     id: 13,
-    title: 'Patrones de Diseño Modernos',
-    price: 48.25,
-    image: 'https://placehold.co/300x450/0f172a/ffffff.png?text=Patrones+Diseno',
+    title: 'Chainsaw Man',
+    price: 23.75,
+    image: 'https://i.postimg.cc/fTq7H5FD/13.jpg',
     quantity: 1
   },
   {
     id: 14,
-    title: 'Nutrición Deportiva Avanzada',
+    title: 'Blue Lock',
     price: 29.99,
-    image: 'https://placehold.co/300x450/1e3a8a/ffffff.png?text=Nutricion+Deportiva',
+    image: 'https://i.postimg.cc/QMGTPzJz/14.jpg',
     quantity: 1
   },
   {
     id: 15,
-    title: 'Transmisiones CVT: Guía Práctica',
+    title: 'Watchmen',
     price: 35.00,
-    image: 'https://placehold.co/300x450/0f172a/ffffff.png?text=Transmisiones+CVT',
+    image: 'https://i.postimg.cc/Gh3wPh0W/15.jpg',
     quantity: 1
   },
   {
     id: 16,
-    title: 'Seguridad en APIs RESTful',
+    title: 'The Sandman, Vol. 1: Preludes & Nocturnes',
     price: 44.50,
-    image: 'https://placehold.co/300x450/1e3a8a/ffffff.png?text=Seguridad+API',
+    image: 'https://i.postimg.cc/1X9TKMdM/16.jpg',
     quantity: 1
   },
   {
     id: 17,
-    title: 'Cálculo para Ingeniería',
+    title: 'Scott Pilgrims Precious Little Life',
     price: 60.00,
-    image: 'https://placehold.co/300x450/0f172a/ffffff.png?text=Calculo+Avanzado',
+    image: 'https://i.postimg.cc/Xvj2Zxrd/17.jpg',
     quantity: 1
   },
   {
     id: 18,
-    title: 'Estructuras de Datos y Algoritmos',
+    title: 'Batman: The Killing Joke',
     price: 53.99,
-    image: 'https://placehold.co/300x450/1e3a8a/ffffff.png?text=Algoritmos',
+    image: 'https://i.postimg.cc/Jh0NVFyZ/18.gif',
     quantity: 1
   },
   {
     id: 19,
-    title: 'El Programador Pragmático',
+    title: 'The Diary of a Young Girl',
     price: 41.50,
-    image: 'https://placehold.co/300x450/0f172a/ffffff.png?text=Programador+Pragmatico',
+    image: 'https://i.postimg.cc/13fX91H6/19.jpg',
     quantity: 1
   },
   {
     id: 20,
-    title: 'Gestión del Tiempo para Estudiantes',
+    title: 'The Little Prince',
     price: 25.00,
-    image: 'https://placehold.co/300x450/1e3a8a/ffffff.png?text=Gestion+Tiempo',
+    image: 'https://i.postimg.cc/vHS82Ssw/20.jpg',
     quantity: 1
   }
 ];
