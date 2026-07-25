@@ -46,7 +46,7 @@ export default function SalesChart() {
           />
           <Bar 
             dataKey="cantidad" 
-            fill="#0ea5e9" 
+            fill="#f59e0b" 
             radius={[4, 4, 0, 0]} 
             name="Unidades en Carrito" 
           />
